@@ -1,0 +1,6 @@
+
+"dependencies": {
+  "@whiskeysockets/baileys": "github:afrizalxd/Baileys",
+  "pino": "^9.6.0",
+  "qrcode-terminal": "^0.12.0"
+}
